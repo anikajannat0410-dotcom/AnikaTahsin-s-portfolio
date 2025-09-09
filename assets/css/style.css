@@ -1,0 +1,267 @@
+*{
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+  
+}
+ul{
+     list-style: none;
+}
+body{
+     background: linear-gradient(to right, #6974DC, #6F60BE);
+     width: 100vw;
+     height: 100vh;
+     overflow-x: hidden;
+
+
+}
+/* navbar start */
+.heading{
+     padding: 30px 0;
+     /* From https://css.glass */
+     /* From https://css.glass */
+          background: rgba(255, 255, 255, 0.15);
+          box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+          backdrop-filter: blur(5.8px);
+          -webkit-backdrop-filter: blur(5.8px);
+          position: sticky;
+          top: 0;
+          right: 0;
+          z-index: 10;
+}
+.navbar{
+     width: 1200px;
+     margin: 0 auto;
+     display: flex;
+     justify-content: space-between;
+    
+}
+.nav_btn{
+     font-size: 14px;
+          font-weight: 600;
+          padding: 12px 24px;
+          cursor: pointer;
+          border: none;
+          border-radius: 25px;
+          color: #ffffff;
+          background-color: #ffffff68;
+}
+.nav_left>h3{
+     color: #ffffff;
+     font-weight: 600;
+     font-size: 20px;
+}
+.nav_ul>li>a{
+     color: #ffffff;
+     text-decoration: none;
+     font-weight: 500;
+     font-size: 20px;
+}
+.nav_ul{
+  display: flex;   
+  gap: 50px;
+}
+/* navbar end */
+/* card section start */
+.card_section{
+          margin-top: 65px;
+          display: flex;
+          justify-content: center;
+}
+.card_container{
+     width: 400px;
+     height:680px;
+     color: #ffffff;
+     display: flex;
+     justify-content: center;
+     flex-direction: column;
+     margin-bottom: 40px;
+     /* From https://css.glass */
+          /* From https://css.glass */
+                background: rgba(255, 255, 255, 0.15);
+               border-radius: 16px;
+               box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+               backdrop-filter: blur(20px);
+               -webkit-backdrop-filter: blur(20px);
+               border: 1px solid rgba(255, 255, 255, 0.4);
+          position: relative;
+          z-index: 1;
+}
+.profile_pic{
+     height: 100px;
+     width: 100px;
+     border: 5px solid #ffffff;
+     border-radius: 50%;
+     margin-bottom: 20px;
+     position: absolute;
+     top: -50PX;
+     left: 150PX;
+
+     
+}
+img:hover{
+     height: 105px;
+     width: 105px;
+     border: 2px solid #ffffff;
+     transition: all .3s ease-in-out;
+     bottom: -8px;
+     right: -8px;
+
+}
+.card_content{
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+
+     
+}
+
+.card_content h1{
+     padding-top: 100px;
+     font-weight: 700;
+     font-size: 35px;
+     margin-bottom: 20px;
+   
+}
+.card_header h2{
+     text-align: center;
+     font-size: 20px;
+     font-weight: 500px;
+     margin-bottom: 20px;
+}
+.profile_description{
+     font-size: 20px;
+     line-height: 1.6;
+     padding: 20px 10px;
+     text-align: center;
+}
+/* card section end */
+/*   skill section start  */
+.skill_section{
+     margin: 0 auto;
+     margin-bottom: 20px;
+}
+.skill_tittle h3{
+     text-align: center;
+     font-size: 20px;
+     font-weight: 600px;
+     margin-bottom: 15px;
+}
+.skill_types{
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: center;
+     gap: 10px;
+     padding: 20px;
+}
+.skill_types .skill_tag{
+     font-size: 18px;
+     font-weight: 500;
+     background-color: #ffffff5e;
+     padding: 8px 16px;
+     border: 1px solid #ffffff42;
+     border-radius: 20px;
+     
+}
+.skill_tag:hover {
+          background: rgba(255, 255, 255, 0.3);
+          transform: translateY(-2px);
+     }
+
+ /*  skill section end  */
+ /* button section start */
+ .button_section{
+     display: flex;
+     justify-content: center;
+     gap: 15px;
+     flex-wrap: wrap;
+     margin-bottom: 20px;
+ }
+.btn_1{
+     display: flex;
+          align-items: center;
+          gap: 8px;
+          cursor: pointer;
+          font-size: 14px;
+          font-weight: 600;
+          padding: 12px 24px;
+          border: none;
+          border-radius: 25px;
+          color: #ffffff;
+          background: linear-gradient(45deg, #ff6b6b, #ff8e53);
+          transition: all.3s ease;
+}
+.btn_1:hover{
+     transform: translateY(-3px);
+
+}
+.btn_2{
+     display: flex;
+     align-items: center;
+     gap: 8px;
+     font-size: 14px;
+     font-weight: 600;
+     padding: 12px 24px;
+     cursor: pointer;
+     border: none;
+     border-radius: 25px;
+     color: #ffffff;
+     background-color: #ffffff68;
+}
+.btn_2:hover {
+     transform: translateY(-3px);
+
+}
+.Contact_btn{
+     height: 60px;
+     width: 60px;
+     padding: 15px;
+     cursor: pointer;
+     font-size: 20px;
+     border: none;
+     border-radius: 50%;
+     color: #ffffff;
+     background: linear-gradient(45deg, #4facfe, #00f2fe);
+     position: absolute;
+     bottom: 20px;
+     right: 20px;
+}
+.Contact_btn:hover {
+     transform: translateY(-3px);
+
+}
+ /* button section end */
+ /* demo-card section start */
+.demo_cards{
+     display: flex;
+     justify-content: center;
+     gap: 20px;
+}
+.demo_card{
+     margin: 10px;
+     padding: 25px;
+     color: #ffffff;
+     background: rgba(255, 255, 255, 0.15);
+          border-radius: 16px;
+          box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+          backdrop-filter: blur(20px);
+          -webkit-backdrop-filter: blur(20px);
+          border: 1px solid rgba(255, 255, 255, 0.4);
+          transition: all.3s ease;
+}
+.demo_card h3{
+     margin-bottom: 20px;
+     font-size: 20px;
+     font-weight: 600;
+}
+.demo_card p{
+     line-height: 26px;
+     font-size: 18px;
+     width: 300px;
+     color: #ffffffed;
+}
+.demo_card:hover {
+     transform: translateY(-3px);
+
+}
+ /* demo-card section end */
